@@ -1,20 +1,37 @@
-# Vidwaan Singhania
+<a href="https://vidwaansinghania.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Vidwaan Singhania. Finance, consulting and the AI tools I build for both." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-I'm a BCom student at UVic Gustavson in Victoria, BC, graduating in 2027. I build AI agents and automation tools for business needs.
+<br>
 
-| Project | What it is |
+I'm a BCom student at UVic Gustavson, graduating in 2027 and heading into finance and consulting. Most of what's here started as a problem in my own work: research I wanted a second check on, a notes vault that kept breaking, a timetable I didn't want to type into a calendar. I built the tool, then cleaned it up so anyone can use it.
+
+**[Website](https://vidwaansinghania.github.io/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/vidwaansinghania/)** &nbsp;·&nbsp; **[White paper](https://vidwaansinghania.github.io/papers/multi-agent-whitepaper.pdf)**
+
+## Selected work
+
+<p>
+<a href="https://github.com/Vidwaansinghania/Multi-Agent-Equity-Research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-multi-agent-dark.svg"><img alt="Multi-agent equity research: ten AI agents argue over one valuation before a BUY, HOLD or SELL call is logged." src="assets/card-multi-agent-light.svg" width="48%"></picture></a>
+<a href="https://vidwaansinghania.github.io/equity-research.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-reports-dark.svg"><img alt="Forty equity research reports on thirty-three companies, each with a DCF, three scenarios and a twelve-month target." src="assets/card-reports-light.svg" width="48%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/Vidwaansinghania/I-to-E-Framework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-i-to-e-dark.svg"><img alt="I to E framework: a five-stage method for taking an operating model from diagnosis to a working design." src="assets/card-i-to-e-light.svg" width="48%"></picture></a>
+<a href="https://github.com/Vidwaansinghania/AI-Skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-skills-dark.svg"><img alt="AI skills: seven skills for finance, writing and better coding agents." src="assets/card-ai-skills-light.svg" width="48%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/Vidwaansinghania/Productivity-Tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-productivity-dark.svg"><img alt="Productivity tools: timetable to calendar, lecture to notes, video to answers, posting to application." src="assets/card-productivity-light.svg" width="48%"></picture></a>
+<a href="https://github.com/Vidwaansinghania/Vault-Build-and-Maintenance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vault-dark.svg"><img alt="Vault build and maintenance: a starter Obsidian vault an AI agent works inside, and the skills that keep it tidy." src="assets/card-vault-light.svg" width="48%"></picture></a>
+</p>
+
+## Also on here
+
+| Repo | What it does |
 |---|---|
-| [Multi-Agent-Equity-Research](https://github.com/Vidwaansinghania/Multi-Agent-Equity-Research) | Ten agents in eight stages research a company, argue both sides and make a BUY, HOLD or SELL call. Each call gets scored against the market a year later. |
-| [Multi Agent Whitepaper](https://vidwaansinghania.github.io/Multi-Agent-Equity-Research/) | A 10-page white paper, readable online. I wrote equity research on eighteen companies, ran the ten agents on six of them and compared the calls. The two methods gave the same rating on five of the six. On Alphabet the agents said SELL where I said HOLD. |
-| [EquityResearchSetup](https://github.com/Vidwaansinghania/EquityResearchSetup) | A starter kit for a one-person equity research desk: an Obsidian vault with Claude Code working inside it, free market data from Alpha Vantage, SEC EDGAR and Yahoo Finance, and reports styled in each company's own brand colours. It is the setup behind the [40 public reports](https://vidwaansinghania.github.io/equity-research.html) on my site. |
-| [I-to-E-Framework](https://github.com/Vidwaansinghania/I-to-E-Framework) | A five-stage operating model framework: diagnose, design, stress-test, build, run and evolve. I built it by putting four published frameworks from McKinsey, Bain, Accenture and KPMG in order, and tested it by reading Unilever's 2024 reorganization against the stages. A two-page [explainer](https://vidwaansinghania.github.io/I-to-E-Framework/) is online. |
-| [The-House-Always-Wins](https://github.com/Vidwaansinghania/The-House-Always-Wins) | A tracker for stock trades disclosed by members of the US Congress. It reads new filings from the House Clerk and Senate eFD sites, has agents check and analyse them, and rebuilds an infographic. |
-| [Finance-Skills](https://github.com/Vidwaansinghania/Finance-Skills) | Four open-source AI skills that form an investment committee: an analyst, a risk officer, a macro analyst and a portfolio manager. They work with any model that can load a prompt. |
-| [Reconciliation-Assistant](https://github.com/Vidwaansinghania/Reconciliation-Assistant) | A variance commentary checker. An AI skill drafts month-end budget-vs-actual commentary, and a script checks every number, direction word and missing driver against the source before a reviewer signs off. |
-| [Self-Improver-Loop](https://github.com/Vidwaansinghania/Self-Improver-Loop) | An AI skill that reads your recent coding-assistant sessions, reports what keeps going wrong, and checks on the next review whether the fixes worked. |
-| [I-Hate-AI-Writing](https://github.com/Vidwaansinghania/I-Hate-AI-Writing) | An AI skill with the rules that keep generated prose from reading like a language model wrote it: banned vocabulary, plain swaps and a final pass to run before delivering text. |
-| Seven more AI skills | [Internship-Scraper](https://github.com/Vidwaansinghania/Internship-Scraper), [Video-Watcher](https://github.com/Vidwaansinghania/Video-Watcher), [Lecture-Notes-Builder](https://github.com/Vidwaansinghania/Lecture-Notes-Builder), [Timetable-to-ICS](https://github.com/Vidwaansinghania/Timetable-to-ICS), [Vault-Health-Check](https://github.com/Vidwaansinghania/Vault-Health-Check), [PDF-to-Profile-Note](https://github.com/Vidwaansinghania/PDF-to-Profile-Note) and [Project-README-Publisher](https://github.com/Vidwaansinghania/Project-README-Publisher), one repo each. |
+| [The-House-Always-Wins](https://github.com/Vidwaansinghania/The-House-Always-Wins) | Tracks stock trades disclosed by members of the US Congress, from the House Clerk and Senate filings to an infographic |
+| [Internship-Scraper](https://github.com/Vidwaansinghania/Internship-Scraper) | Searches LinkedIn and Indeed for internship and co-op postings and exports them to Excel |
+| [Freetools.io](https://github.com/Vidwaansinghania/Freetools.io) | Over a hundred free PDF, image and text tools that run in your browser, with nothing uploaded. [Try it](https://vidwaansinghania.github.io/Freetools.io/) |
 
-More about me is on [my site](https://vidwaansinghania.github.io/), and I'm on [LinkedIn](https://www.linkedin.com/in/vidwaansinghania/).
-
-These are student projects, not investment advice.
+<sub>These are student projects. Nothing here is investment advice.</sub>
