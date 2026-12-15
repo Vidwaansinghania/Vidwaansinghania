@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/banner-pixel.svg" alt="Vidwaan Singhania. BCom student in finance and consulting, UVic Gustavson 2027. Victoria, BC." width="100%">
+  <img src="assets/banner-pixel.svg" alt="Vidwaan Singhania. Builder who understands processes and designs scalable solutions. UVic Gustavson 2027. Victoria, BC." width="100%">
 </p>
 
 <p align="center">
